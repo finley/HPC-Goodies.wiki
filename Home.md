@@ -8,4 +8,9 @@ There are close to 100 such tools in our goodie bag, and we will be committing t
 
 Many of these tools currently expect to be run in an xCAT environment.  The plan moving forward is to modify them (whenever possible) to work in many common cluster management environments.
 
-Also see [GPFS Goodies](https://github.com/finley/GPFS-Goodies)
+[Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository)
+
+Also see:
+* [GPFS Goodies](https://github.com/finley/GPFS-Goodies/wiki)
+* [HPC Goodies](https://github.com/finley/HPC-Goodies/wiki)
+* [SystemImager](https://github.com/finley/SystemImager/wiki)
