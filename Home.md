@@ -13,4 +13,5 @@ Many of these tools currently expect to be run in an xCAT environment.  The plan
 Also see:
 * [GPFS Goodies](https://github.com/finley/GPFS-Goodies/wiki)
 * [HPC Goodies](https://github.com/finley/HPC-Goodies/wiki)
+* [Simple State Manager](https://github.com/finley/SSM)
 * [SystemImager](https://github.com/finley/SystemImager/wiki)
