@@ -12,7 +12,7 @@ _**HPC Goodies includes multiple sub-packages that can be installed independentl
 
 ***
 
-**hpc-goodies-cpu**
+**hpc-goodies-cpu** [_Video Demo_](https://youtu.be/HYzzxXggBOY)
 * Installs an init script with a simple config file to dynamically control key CPU characteristics at the OS level including Turbo (on/off), Hyperthreading (on/off), active real core count, governor, max frequency, min frequency, Max C State, and C1E State (on/off).
 
 **hpc-goodies-gpfs** _(requires xCAT)_
