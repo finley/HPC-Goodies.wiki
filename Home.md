@@ -4,7 +4,7 @@
 
 As of the time of this writing, about a dozen of the tools/commands have been committed to this repo, but there are many many more. :-)  These are scripts and commands that have been created and updated over the course of the past few years during the deployment of large HPC systems, which represent and encapsulate best practices in an easily repeatable form.
 
-[Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository)
+<!-- [Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository) -->
 
 ***
 
@@ -27,7 +27,7 @@ _**HPC Goodies includes multiple sub-packages that can be installed independentl
 * test_infiniband_fabric_info: Produce P2P output describing an already installed IB fabric.  Can identify which node is on which port on which switch.
 * test_infiniband_route_info: Display a route map between two arbitrary nodes showing each hop.
 
-[Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository)
+<!-- [Download and Install](https://github.com/finley/SystemImager/wiki/Package-Repository) -->
 
 Also see:
 * [GPFS Goodies](https://github.com/finley/GPFS-Goodies/wiki)
